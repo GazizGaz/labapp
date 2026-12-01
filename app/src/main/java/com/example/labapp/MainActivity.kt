@@ -41,5 +41,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 fun GreetingPreview() {
     LabAppTheme {
         Greeting("Android")
+        Text("Орта: ${BuildConfig.ENV_NAME}")
     }
 }
